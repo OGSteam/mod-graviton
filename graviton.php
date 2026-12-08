@@ -3,7 +3,7 @@
 * graviton.php Fichier principal
 * @package MOD Graviton
 * @author Kal Nightmare
-* @link https://www.ogsteam.eu
+* @link http://www.ogsteam.fr
 */
 
 if (!defined('IN_SPYOGAME')) {
