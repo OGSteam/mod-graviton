@@ -3,7 +3,7 @@
 * Desinstallation du module
 * @package graviton
 * @author Aeris
-* @link https://board.ogsteam.eu
+* @link http://board.ogsteam.fr
  */
 if (!defined('IN_SPYOGAME')) die('Hacking attempt'); 
 
