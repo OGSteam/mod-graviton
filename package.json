@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/function.test.js",
+    "test:coverage": "c8 --reporter=text --reporter=lcov --include=function.js node --test tests/function.test.js"
+  },
+  "devDependencies": {
+    "c8": "12.0.0"
+  }
+}
